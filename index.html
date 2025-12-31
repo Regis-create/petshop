@@ -277,6 +277,20 @@
         </div>
     </div>
 
+    <!-- Custom Alert Modal -->
+    <div id="modal-alert" class="modal hidden" style="z-index: 2000;">
+        <div class="modal-content" style="max-width: 400px; text-align: center;">
+            <div style="margin-bottom: 20px;">
+                <i class="fa-solid fa-circle-check fa-3x" style="color: #10b981;"></i>
+            </div>
+            <h3 id="alert-message" style="margin-bottom: 20px;">Sucesso!</h3>
+            <div class="form-actions" style="justify-content: center;">
+                <button id="btn-alert-ok" class="btn-primary"
+                    style="background-color: #10b981; min-width:100px;">Ok</button>
+            </div>
+        </div>
+    </div>
+
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <script src="js/supabase-client.js"></script>
     <script src="app.js"></script>

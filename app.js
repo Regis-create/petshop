@@ -123,6 +123,32 @@ window.showConfirm = function (message) {
     });
 };
 
+// Global Custom Alert
+window.showAlert = function (message) {
+    return new Promise((resolve) => {
+        const modal = document.getElementById('modal-alert');
+        const msgEl = document.getElementById('alert-message');
+        const btnOk = document.getElementById('btn-alert-ok');
+
+        if (!modal || !msgEl || !btnOk) {
+            alert(message);
+            resolve();
+            return;
+        }
+
+        msgEl.textContent = message;
+        modal.classList.remove('hidden');
+
+        const handleOk = () => {
+            modal.classList.add('hidden');
+            btnOk.removeEventListener('click', handleOk);
+            resolve();
+        };
+
+        btnOk.addEventListener('click', handleOk);
+    });
+};
+
 // Update Dashboard Stats (Supabase Version)
 async function updateDashboard() {
     try {

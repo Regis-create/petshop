@@ -77,7 +77,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
                 formProduct.reset();
                 modalProduct.classList.add('hidden');
-                alert("Produto salvo com sucesso!"); // Success feedback
+                await showAlert("Produto salvo com sucesso!");
                 await renderProducts();
                 if (typeof updateDashboard === 'function') updateDashboard();
 

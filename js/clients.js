@@ -137,6 +137,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
                 formClient.reset();
                 modalClient.classList.add('hidden');
+                await showAlert("Cliente salvo com sucesso!");
                 await renderClients();
                 if (typeof updateDashboard === 'function') updateDashboard();
 
